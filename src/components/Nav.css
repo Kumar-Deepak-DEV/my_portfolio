@@ -1,0 +1,34 @@
+.NavCont {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0px;
+    padding: 25px 0px 30px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius:10px 10px 0 0 ;
+    z-index: 1000;
+}
+
+.NavCont h1 {
+    margin-left: 50px
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px;
+    margin-right: 100px
+}
+
+.nav-menu a {
+    font-size: 24px;
+    transition: all ease 0.5s;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}

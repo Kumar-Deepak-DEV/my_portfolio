@@ -1,0 +1,20 @@
+.dotted-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #0f0f0f;
+    /* Dark background */
+    z-index: -9999;
+    /* Ensure it stays behind everything */
+    overflow: hidden;
+}
+
+.dot {
+    position: absolute;
+    background-color: #ffffff;
+    border-radius: 50%;
+    pointer-events: none;
+    /* Let clicks pass through */
+}
