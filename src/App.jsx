@@ -6,8 +6,8 @@ import About from "./components/About.jsx"
 import Home from "./components/Home.jsx"
 import Skills from "./components/Skills.jsx"
 import Education from "./components/education.jsx"
-import Projects from "./components/Projects.jsx"
-import Certificates from "./components/Certificates.jsx"
+// import Projects from "./components/Projects.jsx"
+// import Certificates from "./components/Certificates.jsx"
 import Contact from "./components/Contact.jsx"
 import Footer from "./components/Footer.jsx"
 
@@ -20,8 +20,8 @@ function App() {
       <About />
       <Skills />
       <Education />
-      <Certificates />
-      <Projects />
+      {/* <Certificates /> */}
+      {/* <Projects /> */}
       <Contact />
       <Footer />
       <Background />
